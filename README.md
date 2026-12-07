@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="Claude Ingest: Turn a claude.ai data export into project folders and GitHub repos" width="100%"></p>
+
 # claude-ingest
 
 Turn a claude.ai data export into project folders and GitHub repos. Standard library only; needs `git` and `gh` for the publish step.
@@ -32,3 +34,18 @@ Turn a claude.ai data export into project folders and GitHub repos. Standard lib
 ```bash
 python -m unittest discover -s tests
 ```
+
+## Stack
+
+- One Python file (`claude_ingest.py`), standard library only
+- `git` and the GitHub CLI (`gh`) for the optional publish step
+- Tests: `python -m unittest discover -s tests`
+
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
+## License
+
+This project is dual licensed.
+
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
