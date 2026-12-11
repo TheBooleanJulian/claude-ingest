@@ -5,3 +5,5 @@ conversations.json
 __pycache__/
 *.pyc
 .env
+# Google Drive / Windows folder metadata, never commit
+desktop.ini
